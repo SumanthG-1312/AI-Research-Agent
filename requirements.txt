@@ -1,0 +1,12 @@
+
+fastapi
+uvicorn[standard]
+langgraph
+langchain
+langchain-groq
+langchain-core
+ddgs
+python-dotenv
+pydantic
+pytest
+httpx
